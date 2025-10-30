@@ -1,0 +1,5 @@
+{
+  "name": "LexiCraft AI",
+  "description": "An AI-powered legal application for case management and document drafting, featuring template-based generation, a rich text editor, and seamless data recall for different clients.",
+  "requestFramePermissions": []
+}
